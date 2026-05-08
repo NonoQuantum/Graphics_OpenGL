@@ -349,7 +349,7 @@ int main() {
     glutInitDisplayMode(GLUT_RGBA | GLUT_DEPTH | GLUT_DOUBLE);
 
     glutInitWindowSize(width, height);
-    glutCreateWindow("Write Your Group number");
+    glutCreateWindow("Group 15");
     glEnable(GL_DEPTH_TEST);
 
 
